@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>تسجيل الدخول</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: #f0f2f5;
+    }
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .login-box {
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+      width: 360px;
+      text-align: center;
+    }
+    .login-box h1 {
+      color: #1877f2;
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+    .login-box p {
+      font-size: 18px;
+      margin-bottom: 20px;
+      color: #606770;
+    }
+    input {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #1877f2;
+      border: none;
+      border-radius: 6px;
+      color: white;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    button:hover {
+      background: #166fe5;
+    }
+    .link {
+      display: block;
+      margin-top: 15px;
+      color: #1877f2;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .link:hover {
+      text-decoration: underline;
+    }
+    .new-account {
+      margin-top: 20px;
+      background: #42b72a;
+      color: white;
+      font-weight: bold;
+    }
+    .new-account:hover {
+      background: #36a420;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="login-box">
+      <h1>facebook</h1>
+      <p>تواصل مع أصدقائك حول العالم</p>
+      <form>
+        <input type="text" placeholder="البريد الإلكتروني أو رقم الهاتف" required>
+        <input type="password" placeholder="كلمة المرور" required>
+        <button type="submit">تسجيل الدخول</button>
+        <a href="#" class="link">هل نسيت كلمة المرور؟</a>
+        <hr>
+        <button type="button" class="new-account">إنشاء حساب جديد</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
